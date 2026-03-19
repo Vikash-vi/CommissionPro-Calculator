@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commissionpro-Calculator</title>
+    <STYle>
+        /* Design of the complete wab-Page. */
+        body {
+             background-color: rgb(61, 64, 64); /*We changed the b/g color. */
+            text-align:center;
+            padding-top: 10px;
+            font-family: Arial,sans-serif;
+        }
+        /* Design of main calculator box. */
+        #calculator-box {
+            background-color: rgba(72, 73, 73, 0.551);
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10PX;
+            box-shadow: 0 4px 10px rgb(11, 35, 35);
+        }
+        input {
+            border-radius: 15px;
+            text-align: center;
+            background-color: rgb(12, 46, 46);
+            text-shadow: 5px rgb(10, 42, 42);
+            font-size:13px;
+            cursor: progress;
+            padding: 5px;
+        }
+        button {
+            background-color: rgb(12, 46, 46);
+            border-radius: 15px;
+            text-shadow: 5px rgb (10, 42, 42);
+            font-size: 13px;
+            cursor: progress;
+            
+        }
+        button:hover {
+            background-color: rgb(21, 118, 118);
+        }
+        #resultText {
+            margin-top: 45px;
+        }
+        
+    </STYle>
+</head>
+<body>
+    <div id="calculator-box">
+        <h1>My commission calculator</h1>
+        <input type="number" id="salesBox" placeholder="Total Sales (₹)">
+        <input type="number" id="rateBox" placeholder="Commission Rate (%)">
+<br><br>
+<button onclick="calculateCommission()">calculate</button>
+<h3 id="resultText"></h3>
+<script src="script.js"></script>
+    </div>
+</body>
+</html>
